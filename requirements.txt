@@ -1,0 +1,26 @@
+# HWP-PDF 페이지 비교 앱 - 의존성
+# Python 3.10+ (Windows, 한컴오피스 설치 환경 권장)
+
+# PDF 분석 / 렌더링 / 비인쇄 주석
+PyMuPDF>=1.24.0
+
+# 한컴오피스 COM 자동화 + Windows 창 캡처 (Windows 전용)
+pywin32>=306 ; sys_platform == "win32"
+
+# 이미지 처리 / 시각 diff (Phase 2에서 본격 사용)
+opencv-python>=4.9.0
+scikit-image>=0.22.0
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# 폰트 메타데이터 분석 (Phase 1~2)
+fonttools>=4.50.0
+
+# Excel 리포트 (Phase 5)
+openpyxl>=3.1.0
+
+# exe 패키징 (Phase 5, 개발용)
+pyinstaller>=6.0.0
+
+# UI (Phase 4) - 스파이크 단계에서는 불필요
+PySide6>=6.6.0
